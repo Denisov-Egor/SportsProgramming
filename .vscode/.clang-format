@@ -1,0 +1,24 @@
+
+BasedOnStyle: LLVM
+
+# Отступы
+IndentWidth: 2
+TabWidth: 2
+UseTab: Never
+
+# Длина строки
+ColumnLimit: 80
+
+# C++20
+Standard: c++20
+
+# Указатели и ссылки
+DerivePointerAlignment: false
+PointerAlignment: Right
+ReferenceAlignment: Right
+
+# Сортировка include
+SortIncludes: true
+
+# Фигурные скобки
+BreakBeforeBraces: LLVM
